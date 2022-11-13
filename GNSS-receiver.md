@@ -1,0 +1,1 @@
+RF -> digital baseband -> SW
