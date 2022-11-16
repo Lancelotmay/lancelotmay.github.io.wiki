@@ -7,7 +7,8 @@ Some of them are from other sites. I will keep the link to the source.
 I try to use in most case English, especially for technical related topics.
 
 ## Technical
-[[EE]]
+
+### [[EE]]
 
 [[GNSS receiver]]
 
@@ -15,7 +16,7 @@ I try to use in most case English, especially for technical related topics.
 
 [[Nordic semi products]]
 
-[[CS]]
+### [[CS]]
 
 [[nginx]]
 
