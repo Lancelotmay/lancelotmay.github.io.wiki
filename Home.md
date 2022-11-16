@@ -7,16 +7,23 @@ Some of them are from other sites. I will keep the link to the source.
 I try to use in most case English, especially for technical related topics.
 
 ## Technical
+[[EE]]
 
 [[GNSS receiver]]
 
 [[Wireless communication]]
 
+[[Nordic semi products]]
+
+[[CS]]
+
+[[nginx]]
+
 [[VScode]]
 
 [[python]]
 
-[[Nordic semi products]]
+
 
 ## Health
 
