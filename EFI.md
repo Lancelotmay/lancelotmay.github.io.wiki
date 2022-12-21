@@ -17,4 +17,4 @@ convert gpt
 create partition efi size=500
 list part
 ```
-![image](https://user-images.githubusercontent.com/19930426/208908077-988d36bc-1452-4b03-bc60-7750916c722b.png)
+
