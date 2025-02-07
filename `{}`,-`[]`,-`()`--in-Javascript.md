@@ -1,6 +1,6 @@
 Javascript 中 `{}`, `[]`, `()` 的常见语法：
 
-**1. `{}` (Curly Braces/花括号)**
+## 1. `{}` (Curly Braces/花括号)
 
 *   **- Object Literal:**  Defines an object, a collection of key-value pairs.  定义对象，键值对的集合。
     ```javascript
@@ -24,7 +24,7 @@ Javascript 中 `{}`, `[]`, `()` 的常见语法：
     export { myFunction, myVariable };
     ```
 
-**2. `[]` (Square Brackets/方括号)**
+## 2. `[]` (Square Brackets/方括号)
 
 *   **- Array Literal:** Defines an array, an ordered list of values.  定义数组，一个有序的值列表。
     ```javascript
@@ -49,7 +49,7 @@ Javascript 中 `{}`, `[]`, `()` 的常见语法：
     import * as MyModule from './module.js';
     ```
 
-**3. `()` (Parentheses/圆括号)**
+## 3. `()` (Parentheses/圆括号)
 
 *   **- Function Call:** Invokes a function.  调用函数。
     ```javascript
