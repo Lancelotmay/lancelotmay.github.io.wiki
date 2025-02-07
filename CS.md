@@ -1,2 +1,2 @@
 [[program language compare]]
-[[`{}`, `[]`, `()`  in Javascript]]
+[[Javascript]]
